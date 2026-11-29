@@ -1,6 +1,6 @@
 cask "notch-bar" do
-  version "0.2.3"
-  sha256 "0d93b0a6c3a6763adfeadc107ca60cd27c81673fc10b32bdd79ccf949774d22c"
+  version "0.2.4"
+  sha256 "7d18ff7d0d0e5cb0b8d4eb1998a2ea7884ed05af17d44931cdac62a71b249fc7"
 
   url "https://github.com/maxpaulus43/notch-bar/releases/download/v#{version}/NotchBar.zip"
   name "NotchBar"
